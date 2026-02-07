@@ -1,6 +1,12 @@
 import java.util.Scanner;
-
+ /**
+  * This is Java Docs
+  */
 public class Prctc5Swap {
+    /**
+     * Intro to Java Docs
+     * @param args
+     */
     public static void main(String[] args) {
         
     int a =2;

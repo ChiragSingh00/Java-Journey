@@ -279,3 +279,24 @@ B]Loops
 }
 
 * Key things to remeber (Intialization,Condition,Updateing Value)
+
+B]Functions/Methods(for Java)
+Block of reusable code.
+DRY Principle -> Don't Repeat Yourself
+Organize code and perform specific tsks.
+Naming rule is same as Variable names.
+Syntax :  e.g. public int addition(int operand1 , int operand2) 
+{
+  int sum ;
+  sum=operand1+operand2;
+  return sum;
+}
+public ->Modifier to be accessed through JVM 
+int -> Return type
+addition -> Function name
+(int operand1, int operand2) -> Parameter-List
+{
+   
+} -> Function Body
+
+*As all the functions belons to a class in Java ,therefore they are called Methods in java.
