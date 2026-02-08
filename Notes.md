@@ -1,13 +1,13 @@
 # Unit 1
  
 A] Byte Code : -
-IT is said to be 0's & 1's. But it is also a verified code. 
+1)IT is said to be 0's & 1's. But it is also a verified code. 
 Which is done by compiler to hide the source code and maintain ownership . 
-Due to whcih compiler makes the code error free , bug free and ensure it is an intermediate state , where it is not readable by humans.
-JVM converts it byte code into Machine Code . Every machine has its own JVM.
+2)Due to whcih compiler makes the code error free , bug free and ensure it is an intermediate state , where it is not readable by humans.
+3)JVM converts it byte code into Machine Code . Every machine has its own JVM.
 So, Due to Bytecode - Souce code is secured, verifies and Automatically runs the code on every machine.
-JVM makes the ocde wite once and run anywhere irresepective of the machine configurations.
-It makes the code secure in such a way that it does not reqiure actual machines , as byte code runs on JVM which serves as Machine to run any application. Also it can define the maximum memory usage . It can manage the access. It also Defines and manages resources for applications. This is also said to be  Sandboxing.
+4)JVM makes the ocde wite once and run anywhere irresepective of the machine configurations.
+5)It makes the code secure in such a way that it does not reqiure actual machines , as byte code runs on JVM which serves as Machine to run any application. Also it can define the maximum memory usage . It can manage the access. It also Defines and manages resources for applications. This is also said to be  Sandboxing.
 
 B] Java Buzzwords : -
 1]Robustness
@@ -29,9 +29,9 @@ JVM is aligned with high performance due to updates in JVM.
 Java made the libraries in sucha way that is easy to access resources from internet.
 It is designed to algine perfectly with Network Based Appliccation and to perform smoothly with interneet.
 
-C] Object-Orientes Programming : -
+C] Object-Oriented Programming : -
 Ways to Write code 
-1]Procedural - In this code is written based on procedures ,tasks to perform . Here code is written as a procdures , where ocde directly starts with functions and methods. 
+1]Procedural - In this code is written based on procedures ,tasks to perform . Here code is written as a procdures , where code directly starts with functions and methods. 
 2]Object-Oriented - Here focus is on data. According to data , objects and classes are defined and their properties are declared and tasks are assigned.
 
 # Unit 2
@@ -46,49 +46,50 @@ public class ProgramTextEditor {
   }
 } 
 
-to execute Explaination :
-public - Public ensures that JVM can access (Eveeryone can access it)
-class - To define a class
-Next , className - className should not include any space , hyphen , etc., New word can be start with Capital Letter.
-{} - contains the full class code.
-void - the return type , void returns nothing.
-main - name of thid method , JVM searches for Main to start executing
-(String[] args) - to take user input
-; - to define the ending of line
+a]to execute Explaination :
+1)public - Public ensures that JVM can access (Eveeryone can access it)
+2)class - To define a class
+3)Next , className - className should not include any space , hyphen , etc., New word can be start with Capital Letter.
+4){} - contains the full class code.
+5)void - the return type , void returns nothing.
+6)main - name of thid method , JVM searches for Main to start executing
+7)(String[] args) - to take user input
+8); - to define the ending of line
 
-.Java - Contains Java Source Code , High level , Used in Development ,Editable , Human Readable
+a].Java - Contains Java Source Code , High level , Used in Development ,Editable , Human Readable
 
-.Class - Contains Java Bytecode , For JVM to execute , Not meant to edited as it is already in Bytecode.
+b].Class - Contains Java Bytecode , For JVM to execute , Not meant to edited as it is already in Bytecode.
 
 
 
-JDK :- 1)Software required to develop Java Applicationss.
+a]JDK :- 1)Software required to develop Java Applicationss.
        2)Includes JRE , Interpreter/Loader , compiler , Document generator.
        3)Superset of JRE.
 
-JRE :- 1)Part of JDK , But can be download separately.
+b]JRE :- 1)Part of JDK , But can be download separately.
        2)Provides Libraries , JVM and other components.
        3)Dose not have tools like compiler or interpreter.
 
-JVM ;- 1)Part of JVM , responsible for executing bytecode.
+c]JVM ;- 1)Part of JVM , responsible for executing bytecode.
        2)Ensures that write once and run anywhere.
        3)Not a platform independent. Evey machine needed its separate JVM. Depends on Operating system.
 
 [public static void main (String args[])] :-
-public - THe main method should be public is to access it through JVM.
-static - This is a keyword , it states it porvides that creating object is not mandatory to execute.
-void - a return type , it return's nothing.
-main - It's a enttry point , JVM searches for main and starts exceuting the code.It's a kind of entry point. without it JVM  does not know , where to begin running the code.
-(String args[]) - Array of string type as it can hold multiple values of same type. args can be renamed with anyname b but args is industry standard.
+1)public - THe main method should be public is to access it through JVM.
+2)static - This is a keyword , it states it porvides that creating object is not mandatory to execute.
+3)void - a return type , it return's nothing.
+4)main - It's a enttry point , JVM searches for main and starts exceuting the code.It's a kind of entry point. without it JVM  does not know , where to begin running the code.
+5)(String args[]) - Array of string type as it can hold multiple values of same type. args can be renamed with anyname but args is industry standard.
 
 *IDE(INtegrated Development Environment)
 import java.lang.*; - Provides the already written functionalities like System.out.print , etc.
 
 # Unit 3
 
-A]Variables - They are containers for storing data values.Address of memory locatiion.Contains Variable Name and Value.
-int yourNumber =45;
-int yourNumber :- Declaration , =45 :- Initalization
+A]Variables - 
+1)They are containers for storing data values.Address of memory locatiion.Contains Variable Name and Value.
+E.g.1)int yourNumber =45;
+    2)int yourNumber :- Declaration , =45 :- Initalization
 You can separately Declare any variable and Intialize it later.
 
 Data Type  |    Size       |  Deafult Value       
@@ -133,11 +134,11 @@ Identifier(Variable) Rules :-
 4) They are case-sensitive
 
 B]Literals 
-Integer literals - 10,5,-8,etc.
-Floating-point literals - 1.2,0.25,-1.999,etc.
-Boolean literals - true,false
-Character literals - 'a','A','N',etc.It is stored in single quotes as it's size is 2 byte and can only store single clock.
-string literals - "hi","hello",etc.
+1)Integer literals - 10,5,-8,etc.
+2)Floating-point literals - 1.2,0.25,-1.999,etc.
+3)Boolean literals - true,false
+4)Character literals - 'a','A','N',etc.It is stored in single quotes as it's size is 2 byte and can only store single clock.
+5)string literals - "hi","hello",etc.
 Basically Any vlaue is nothing but literals.
 
 C]Escape Sequences 
@@ -212,9 +213,9 @@ E]Unary Operators
 
 F]if-else Statements
 Syntax : Uses if () {} to check a condition.
-It executes based on condition.
-You can avoid curly brackets if you have single line to print.In curly brackets you can print as many as statements you want.But it is not a industry practice
-If-else Ladder (Syntax 1) -> if () {
+1)It executes based on condition.
+2)You can avoid curly brackets if you have single line to print.3)In curly brackets you can print as many as statements you want.But it is not a industry practice
+4)If-else Ladder (Syntax 1) -> if () {
   }else {
     if (){
 
@@ -266,9 +267,9 @@ J]Bitwise Operators
 # Unit 5
 
 A]Comments
-Used to add notes in Java codde.
-Improves readability.
-Syntax : 1) Single Line -> //
+1)Used to add notes in Java codde.
+2)Improves readability.
+3)Syntax : 1) Single Line -> //
          2) Multi Line -> /* */
          3) Java Docs -> /** */ 
 
@@ -280,12 +281,12 @@ B]Loops
 
 * Key things to remeber (Intialization,Condition,Updateing Value)
 
-B]Functions/Methods(for Java)
-Block of reusable code.
-DRY Principle -> Don't Repeat Yourself
-Organize code and perform specific tsks.
-Naming rule is same as Variable names.
-Syntax :  e.g. public int addition(int operand1 , int operand2) 
+C]Functions/Methods(for Java)
+1)Block of reusable code.
+2)DRY Principle -> Don't Repeat Yourself
+3)Organize code and perform specific tsks.
+4)Naming rule is same as Variable names.
+5)Syntax :  e.g. public int addition(int operand1 , int operand2) 
 {
   int sum ;
   sum=operand1+operand2;
@@ -300,3 +301,53 @@ addition -> Function name
 } -> Function Body
 
 *As all the functions belons to a class in Java ,therefore they are called Methods in java.
+
+D]Return Satement
+1)Sends a value back from a function.
+2)It can return Value , Varibale , calculation ,etc.
+3)return ends the function immidiately.
+4)Prefer returning values over using global variables.
+5)Function calls make code jump around.
+
+E]Argumnets/Parameters
+1)Input values that a function takes is a parameter.
+2)Paraameter put values into function , while return gets value out.
+3)Naming convention is same as variables.
+4)Functions can take more than more one.
+5)Can set a default value foe parameter.
+6)Values dfeined in a method is a Parameter and  values passed in a method is a Argument.
+
+
+# Unit6
+
+A]Array(1D Array)
+1)An Array is just a ;ist of values.
+2)Index starts with 0.
+3)Arrays are used fir storing multiple values in a single variable.
+4)Allocates the contiguous locations available in memory.
+5)Syntax : - 
+a]int[] myInts=new int[10];
+int[] ->Type of array 
+myInts ->array variable name
+new int -> element type
+[10] -> length
+b]int[] intValues={1,2,3,4,5,6,7,8,9,10}
+int[] ->Type of array
+int Values ->array variable name
+ {1,2,3,4,5,6,7,8,,9,10} ->List of Initialization values
+6)Use{} to creat a new array, {} enclose list of values
+7)Arrays can be saved to a variable.
+8)Accessing values : use [] with index.
+9)Syntax Rules :a)Brackets start and end the array.
+                b)Values separated by commas.
+                c)Can span multiple lines.
+10)array's size cannot be modified once it is declared or crated.
+
+
+B]2D Arrays
+1)Syntax : -
+a]int[][] numArr=new int[2][3];
+Here, no of colums should be in eah row.
+b]int[][] inArray={{1,2,3},{4,5,6}};
+Here , it is not mandatory to have same no of columns.
+Inner array can be of diiferent size. They are said to be hetrogenous Array.But it is not used for simplicity.
